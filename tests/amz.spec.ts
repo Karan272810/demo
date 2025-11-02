@@ -6,12 +6,12 @@ test ("amazon login", async({page})=>{
     await mobile.waitFor()
     await mobile.fill("iphone")
     await mobile.press("Enter")
-    await page.waitForTimeout(5000)
-    try{
-    const rupe1 = await page.locator(`//span[starts-with(text(),"₹2")]`).click()
-    }catch(e){
-    const rupe2 = await page.locator(`//span[starts-with(text(),"₹40")]`).click()
-    }
+    await page.waitForTimeout(5000);
+
+    const rupe1 = await page.locator(`//span[starts-with(text(),"₹27")]`)
+    const rupe2 = await page.locator(`//span[starts-with(text(),"₹40")]`)
+    await page.click(`//span[starts-with(text(),"₹27")]`);
+    
 
     //await page.getByText(`₹40,000 - ₹62,000`).click()
 
